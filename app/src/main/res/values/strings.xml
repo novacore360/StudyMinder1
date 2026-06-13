@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StudyMinder</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_subjects">Subjects</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_rank">Rank</string>
+    <string name="tab_upcoming">Upcoming</string>
+    <string name="tab_all">All</string>
+    <string name="no_schedules">No schedules yet.\nTap + to add one!</string>
+    <string name="no_subjects">No subjects yet.\nTap + to add one!</string>
+    <string name="no_upcoming">No upcoming schedules\nin the next 48 hours 🎉</string>
+
+    <!-- Rank tab -->
+    <string name="current_rank_label">CURRENT RANK</string>
+    <string name="all_ranks_label">🏅 All Ranks</string>
+    <string name="unranked_title">Seeker</string>
+    <string name="unranked_quote">Every journey begins with a single step.</string>
+    <string name="max_rank_label">👑 MAX RANK ACHIEVED</string>
+    <string name="rank_locked_format">Reach %1$d Mark As Done to unlock</string>
+    <string name="rank_unlocked_format">Unlocked at %1$d Mark As Done</string>
+</resources>
