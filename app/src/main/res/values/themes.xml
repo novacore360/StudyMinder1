@@ -65,14 +65,28 @@
         <item name="cornerSizeBottomRight">0dp</item>
     </style>
 
-    <style name="DatePickerStyle" parent="Theme.Material3.Light.Dialog">
+    <!-- Force white dialog background + dark OK/Cancel text -->
+    <style name="DatePickerStyle" parent="Theme.AppCompat.Light.Dialog">
         <item name="colorPrimary">@color/mocha_green</item>
-        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorAccent">@color/mocha_green</item>
+        <item name="android:background">@color/white</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:buttonBarButtonStyle">@style/PickerButtonStyle</item>
     </style>
 
-    <style name="TimePickerStyle" parent="Theme.Material3.Light.Dialog">
+    <style name="TimePickerStyle" parent="Theme.AppCompat.Light.Dialog">
         <item name="colorPrimary">@color/mocha_green</item>
-        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorAccent">@color/mocha_green</item>
+        <item name="android:background">@color/white</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:buttonBarButtonStyle">@style/PickerButtonStyle</item>
+    </style>
+
+    <style name="PickerButtonStyle" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:textColor">@color/mocha_green_dark</item>
+        <item name="android:textStyle">bold</item>
     </style>
 
     <style name="SectionHeader" parent="TextAppearance.Material3.TitleMedium">
